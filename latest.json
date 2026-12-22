@@ -1,0 +1,11 @@
+{
+  "version": "0.1.8",
+  "notes": "Ordre de réparation par demandes, impression et facture (#3)",
+  "pub_date": "2026-12-22T22:10:13.898Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVFYL1U1ZFk0bVhFa3Q2bDUwNFd2ZlF0M0N0NGFlNVNnVml6cE8yakErbDFSWUtHRGZkRFRBU1BtT1JJY3BEYzNHUnpuQ2NpRG5HU1dMcHQzb1Y5ZysxL1NPTnpjVWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc3NDEzCWZpbGU6UHJvZmlsY2FyIEdhcmFnZV8wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKYVhocW1LYmdRd1NWK2tJbUhjK1VpNWU0M1RmM0tSYTJISmJpTTRIcEMvSENzNmgxamZmMEQzblBoOHAxYitQWnJselcvNHU1MDRBUjlPMGdCeEdtQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/profilcar/profilcar-garage-updates/main/ProfilcarGarage_0.1.8_x64-setup.exe"
+    }
+  }
+}

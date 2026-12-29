@@ -1,0 +1,11 @@
+{
+  "version": "0.1.13",
+  "notes": "Rendez-vous à la souris, fenêtre séparée, impression, horaires, straight time (#8)",
+  "pub_date": "2026-12-29T03:07:34.384Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVFYL1U1ZFk0bWF1RlVsWnE0OS9OSCtva2FVa3F4TkZKTytHajJUbTlZRHIzS2phZnVOb2NMVXVTamVFdXpIWmVpc2pBTGJHM3FCNUJpdU54VUtocWZHMlVoTUFWN3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEzNjU0CWZpbGU6UHJvZmlsY2FyIEdhcmFnZV8wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpDR3d6OGlZOUpKWU1Gei9ualFyWUZyNUhXZml5ajI0c04xVUdLSTFYenBOTnUxMnlTU04wYTFjSEp5U3NSM3hnYkhKM2QvL3B1QUZqU0N5UE9LTzZDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/profilcar/profilcar-garage-updates/main/ProfilcarGarage_0.1.13_x64-setup.exe"
+    }
+  }
+}
